@@ -26,7 +26,7 @@ All values in OKLCH. Reduce chroma at extremes. Never `#000` or `#fff`.
 --focus:        oklch(0.50 0.16 32);     /* focus outline, same as accent */
 ```
 
-**Accent appears only on**: the Currently date stamp; link hover (text-decoration-color); the Resume departing-glyph (`↗`); Chocolata's heart emotes in the masthead. That's the entire budget.
+**Accent appears only on**: link hover (text-decoration-color); the Resume departing-glyph (`↗`); Chocolata's heart emotes in the masthead. That's the entire budget.
 
 **Contrast**:
 - `--ink` on `--bg`: ~13.0:1 (well above AAA).
@@ -92,7 +92,7 @@ Root font-size scales lightly with viewport for legibility:
 
 ### Voice rules
 
-- Italic is for unlinked inline emphasis (the Currently date stamp) and captions. Links are never italic, even when the linked text is a project or article name. Headings and the masthead aside stay upright.
+- Italic is for unlinked inline emphasis and captions. Labels and the Currently date stamp stay upright (Geist has no true italic, and a slanted uppercase label reads as decoration). Links are never italic, even when the linked text is a project or article name. Headings and the masthead aside stay upright.
 - The h1 "Vignesh" is Geist 650, `letter-spacing: -0.035em`, set at display size.
 - Section eyebrows are uppercase Geist 500 with `letter-spacing: 0.08em`.
 - Body line length is capped via `max-width: 36rem` on the main column (~65-70ch).
@@ -150,7 +150,7 @@ Lede paragraph (slightly larger) followed by body paragraphs. No styling beyond 
 
 ### `section.currently`
 
-Eyebrow label "Currently" with date stamp in `--accent` color, followed by 3-4 short italic-friendly lines as a styled `<ul>` without bullets.
+Eyebrow label "Currently" with its date stamp in the same ink as the label (upright, no accent), followed by 3-4 short italic-friendly lines as a styled `<ul>` without bullets.
 
 ### `section.work`, `section.beyond`
 
