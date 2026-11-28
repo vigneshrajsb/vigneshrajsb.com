@@ -663,10 +663,7 @@ section:last-of-type {
 }
 
 .eyebrow .date {
-    color: var(--accent);
     margin-left: 0.4rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
 }
 
 /* Wide viewport: eyebrow moves into the left margin */
