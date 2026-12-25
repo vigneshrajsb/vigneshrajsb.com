@@ -74,7 +74,10 @@ A post touches seven files. Miss one and the post silently fails to propagate.
 
 ### 2. Images
 
-- Live in `writing/assets/`, referenced relatively (`../assets/…`).
+- Live in `writing/assets/`, referenced relatively (`../assets/…`). This only
+  works because `vercel.json` sets `"trailingSlash": true`, which redirects
+  `/writing/<slug>` to `/writing/<slug>/`; without it, a link missing the
+  slash resolves `../assets/` to `/assets/` and every image 404s.
 - Heroes: resize to ~1200px wide, JPEG quality ~80 (target ~100-150 KB).
   `sips -s format jpeg -s formatOptions 82 --resampleWidth 1200 in.png --out out.jpg`
 - Every `img` gets real `width`/`height` attributes and descriptive `alt`
